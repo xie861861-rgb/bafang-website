@@ -1,0 +1,20 @@
+[
+  {
+    "id": "admin-001",
+    "email": "admin@bafang.com",
+    "name": "管理员",
+    "password": "YWRtaW4xMjM=",
+    "phone": "13800138000",
+    "role": "admin",
+    "createdAt": "2024-01-01T00:00:00Z"
+  },
+  {
+    "id": "member-001",
+    "email": "member@bafang.com",
+    "name": "测试会员",
+    "password": "bWVtYmVyMTIz",
+    "phone": "13800138001",
+    "role": "member",
+    "createdAt": "2024-06-01T00:00:00Z"
+  }
+]

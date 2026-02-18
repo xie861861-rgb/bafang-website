@@ -1,0 +1,63 @@
+[
+  {
+    "id": "sub-001",
+    "userId": "member-001",
+    "serviceName": "AI增长引擎计划",
+    "serviceType": "ai-growth",
+    "status": "in-progress",
+    "progress": 65,
+    "startDate": "2024-06-15T00:00:00Z",
+    "endDate": "2024-09-15T00:00:00Z",
+    "price": 29999,
+    "diagnosisReport": {
+      "score": 72,
+      "summary": "企业整体经营状况良好，AI应用有较大提升空间",
+      "issues": ["数字化营销渠道单一", "客户转化率低于行业平均", "数据资产利用率不足"],
+      "recommendations": ["建立多渠道营销矩阵", "引入AI客服提升响应效率", "部署CRM系统整合客户数据"]
+    },
+    "resourceConfig": {
+      "budget": 500000,
+      "allocated": 320000,
+      "channels": ["抖音", "微信", "百度", "小红书"]
+    },
+    "growthReport": {
+      "month": "2024-07",
+      "revenue": 850000,
+      "growth": 15.5,
+      "metrics": { "leads": 126, "conversion": 8.2, "retention": 78 }
+    }
+  },
+  {
+    "id": "sub-002",
+    "userId": "member-001",
+    "serviceName": "经营诊断与AI部署",
+    "serviceType": "diagnosis",
+    "status": "completed",
+    "progress": 100,
+    "startDate": "2024-06-15T00:00:00Z",
+    "endDate": "2024-07-15T00:00:00Z",
+    "price": 9999,
+    "diagnosisReport": {
+      "score": 72,
+      "summary": "企业整体经营状况良好，AI应用有较大提升空间",
+      "issues": ["数字化营销渠道单一", "客户转化率低于行业平均"],
+      "recommendations": ["建立多渠道营销矩阵", "引入AI客服"]
+    }
+  },
+  {
+    "id": "sub-003",
+    "userId": "member-001",
+    "serviceName": "资源激活与资金配置",
+    "serviceType": "resource",
+    "status": "in-progress",
+    "progress": 45,
+    "startDate": "2024-07-01T00:00:00Z",
+    "endDate": "2024-10-01T00:00:00Z",
+    "price": 19999,
+    "resourceConfig": {
+      "budget": 300000,
+      "allocated": 150000,
+      "channels": ["抖音", "微信"]
+    }
+  }
+]
